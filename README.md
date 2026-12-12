@@ -14,14 +14,7 @@ Claude Code: `claude mcp add --transport http pushimo https://api.pushimo.com/mc
 
 ## 2. Add the skill (for the /pushimo command)
 
-**Claude Code:**
-
-```
-/plugin marketplace add pushimo/pushimo-claude
-/plugin install pushimo@pushimo
-```
-
-**Claude app:** download `pushimo-skill.zip` from the [latest release](../../releases) (or from pushimo.com/ai-tools)
+Download `pushimo-skill.zip` from the [latest release](../../releases) (or from pushimo.com/ai-tools)
 and upload it in **Customize › Skills**.
 
 ## 3. Commands
