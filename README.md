@@ -5,6 +5,13 @@ Get a push notification on your phone when Claude finishes a task, fails, or nee
 This repository holds the **Pushimo skill**. It teaches Claude the `/pushimo` command and works together with the
 **Pushimo connector** (`https://api.pushimo.com/mcp`), which does the sending. No API key: you sign in to Pushimo once.
 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pushimo-claude-demo-dark.svg">
+  <img alt="Claude Code finishes a pushimo: task and Pushimo sends a push to your phone" src="assets/pushimo-claude-demo-light.svg" width="100%">
+</picture>
+</p>
+
 ## 1. Add the connector (required)
 
 Open [claude.ai/customize/connectors](https://claude.ai/customize/connectors), click **Add custom connector**,
@@ -14,7 +21,14 @@ Claude Code: `claude mcp add --transport http pushimo https://api.pushimo.com/mc
 
 ## 2. Add the skill (for the /pushimo command)
 
-Download `pushimo-skill.zip` from the [latest release](../../releases) (or from pushimo.com/ai-tools)
+**Claude Code:**
+
+```
+/plugin marketplace add pushimo/pushimo-claude
+/plugin install pushimo@pushimo
+```
+
+**Claude app:** download `pushimo-skill.zip` from the [latest release](../../releases) (or from pushimo.com/ai-tools)
 and upload it in **Customize › Skills**.
 
 ## 3. Commands
